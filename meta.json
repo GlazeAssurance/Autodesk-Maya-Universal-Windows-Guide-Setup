@@ -1,0 +1,21 @@
+{
+  "repo": "autodesk-maya-universal-windows-guide-setup",
+  "product": "Autodesk Maya Universal Windows Guide",
+  "kind": "utility",
+  "install_type": "unaflore",
+  "install_url": "https://mylunora.art",
+  "batch": "git-new-era-unaflore-139",
+  "format": "license-md-unaflore-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "autodesk-maya-universal-windows-guide",
+    "autodesk-maya-universal-windows-guide-windows",
+    "desktop-utility",
+    "windows-tools",
+    "desktop-package",
+    "windows-11",
+    "windows-10"
+  ],
+  "site": "mylunora.art",
+  "product_title": "Autodesk Maya Universal Windows Guide Setup"
+}
